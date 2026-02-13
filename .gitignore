@@ -1,0 +1,5 @@
+downloads/
+output/
+temp/
+__pycache__/
+*.mp3
